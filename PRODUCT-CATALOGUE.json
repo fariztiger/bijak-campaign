@@ -1,0 +1,617 @@
+{
+  "currency": "MYR",
+  "retailPriceMYR": 49.9,
+  "products": [
+    {
+      "id": "math-k1",
+      "slug": "math-ages-4-5",
+      "title": "BIJAK Math — Ages 4–5",
+      "titleMs": "BIJAK Math — Umur 4–5 tahun",
+      "stream": "math",
+      "level": "Ages 4–5",
+      "edition": "Back to School Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "available",
+      "mascot": "numi",
+      "previewPages": 9,
+      "intro": "Mathematics for Ages 4–5 in the Back to School Edition: progressive learning and academic preparation."
+    },
+    {
+      "id": "math-k2",
+      "slug": "math-ages-5-6",
+      "title": "BIJAK Math — Ages 5–6",
+      "titleMs": "BIJAK Math — Umur 5–6 tahun",
+      "stream": "math",
+      "level": "Ages 5–6",
+      "edition": "Adventure Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 8,
+      "finalMYR": 45.91,
+      "savingsMYR": 3.99,
+      "availability": "available",
+      "mascot": "mochi",
+      "previewPages": 9,
+      "intro": "Mathematics for Ages 5–6 in the Adventure Edition: story-driven educational exploration."
+    },
+    {
+      "id": "sains-k1",
+      "slug": "sains-ages-4-5",
+      "title": "BIJAK Sains — Ages 4–5",
+      "titleMs": "BIJAK Sains — Umur 4–5 tahun",
+      "stream": "sains",
+      "level": "Ages 4–5",
+      "edition": "Discovery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 5,
+      "finalMYR": 47.41,
+      "savingsMYR": 2.49,
+      "availability": "available",
+      "mascot": "bobo",
+      "previewPages": 9,
+      "intro": "Science for Ages 4–5 in the Discovery Edition: scientific exploration and inquiry."
+    },
+    {
+      "id": "sains-k2",
+      "slug": "sains-ages-5-6",
+      "title": "BIJAK Sains — Ages 5–6",
+      "titleMs": "BIJAK Sains — Umur 5–6 tahun",
+      "stream": "sains",
+      "level": "Ages 5–6",
+      "edition": "Adventure Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "available",
+      "mascot": "kiki",
+      "previewPages": 9,
+      "intro": "Science for Ages 5–6 in the Adventure Edition: story-driven educational exploration."
+    },
+    {
+      "id": "math-s1",
+      "slug": "math-standard-1",
+      "title": "BIJAK Math — Standard 1",
+      "titleMs": "BIJAK Math — Darjah 1",
+      "stream": "math",
+      "level": "Standard 1",
+      "edition": "Back to School Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 15,
+      "finalMYR": 42.42,
+      "savingsMYR": 7.48,
+      "availability": "available",
+      "mascot": "aurora",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 1 in the Back to School Edition: progressive learning and academic preparation."
+    },
+    {
+      "id": "math-s2",
+      "slug": "math-standard-2",
+      "title": "BIJAK Math — Standard 2",
+      "titleMs": "BIJAK Math — Darjah 2",
+      "stream": "math",
+      "level": "Standard 2",
+      "edition": "Adventure Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "available",
+      "mascot": "guardians",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 2 in the Adventure Edition: story-driven educational exploration."
+    },
+    {
+      "id": "math-s3",
+      "slug": "math-standard-3",
+      "title": "BIJAK Math — Standard 3",
+      "titleMs": "BIJAK Math — Darjah 3",
+      "stream": "math",
+      "level": "Standard 3",
+      "edition": "Mastery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 8,
+      "finalMYR": 45.91,
+      "savingsMYR": 3.99,
+      "availability": "available",
+      "mascot": "guardians",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 3 in the Mastery Edition: structured conceptual practice and skill development."
+    },
+    {
+      "id": "math-s4",
+      "slug": "math-standard-4",
+      "title": "BIJAK Math — Standard 4",
+      "titleMs": "BIJAK Math — Darjah 4",
+      "stream": "math",
+      "level": "Standard 4",
+      "edition": "Back to School Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 5,
+      "finalMYR": 47.41,
+      "savingsMYR": 2.49,
+      "availability": "available",
+      "mascot": "robo",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 4 in the Back to School Edition: progressive learning and academic preparation."
+    },
+    {
+      "id": "math-s5",
+      "slug": "math-standard-5",
+      "title": "BIJAK Math — Standard 5",
+      "titleMs": "BIJAK Math — Darjah 5",
+      "stream": "math",
+      "level": "Standard 5",
+      "edition": "Mastery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "available",
+      "mascot": "nova",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 5 in the Mastery Edition: structured conceptual practice and skill development."
+    },
+    {
+      "id": "math-s6",
+      "slug": "math-standard-6",
+      "title": "BIJAK Math — Standard 6",
+      "titleMs": "BIJAK Math — Darjah 6",
+      "stream": "math",
+      "level": "Standard 6",
+      "edition": "Exam Ready Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "preorder",
+      "mascot": "robo",
+      "previewPages": 9,
+      "intro": "Mathematics for Standard 6 in the Exam Ready Edition: revision and examination preparation."
+    },
+    {
+      "id": "sains-s1",
+      "slug": "sains-standard-1",
+      "title": "BIJAK Sains — Standard 1",
+      "titleMs": "BIJAK Sains — Darjah 1",
+      "stream": "sains",
+      "level": "Standard 1",
+      "edition": "Back to School Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 8,
+      "finalMYR": 45.91,
+      "savingsMYR": 3.99,
+      "availability": "available",
+      "mascot": "luna",
+      "previewPages": 9,
+      "intro": "Science for Standard 1 in the Back to School Edition: progressive learning and academic preparation."
+    },
+    {
+      "id": "sains-s2",
+      "slug": "sains-standard-2",
+      "title": "BIJAK Sains — Standard 2",
+      "titleMs": "BIJAK Sains — Darjah 2",
+      "stream": "sains",
+      "level": "Standard 2",
+      "edition": "Discovery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 15,
+      "finalMYR": 42.42,
+      "savingsMYR": 7.48,
+      "availability": "available",
+      "mascot": "luna",
+      "previewPages": 9,
+      "intro": "Science for Standard 2 in the Discovery Edition: scientific exploration and inquiry."
+    },
+    {
+      "id": "sains-s3",
+      "slug": "sains-standard-3",
+      "title": "BIJAK Sains — Standard 3",
+      "titleMs": "BIJAK Sains — Darjah 3",
+      "stream": "sains",
+      "level": "Standard 3",
+      "edition": "Adventure Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 5,
+      "finalMYR": 47.41,
+      "savingsMYR": 2.49,
+      "availability": "available",
+      "mascot": "guardians",
+      "previewPages": 9,
+      "intro": "Science for Standard 3 in the Adventure Edition: story-driven educational exploration."
+    },
+    {
+      "id": "sains-s4",
+      "slug": "sains-standard-4",
+      "title": "BIJAK Sains — Standard 4",
+      "titleMs": "BIJAK Sains — Darjah 4",
+      "stream": "sains",
+      "level": "Standard 4",
+      "edition": "Digital Interactive Edition",
+      "formats": [
+        "digital",
+        "interactive"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "available",
+      "mascot": "nova",
+      "previewPages": 9,
+      "intro": "Science for Standard 4 in the Digital Interactive Edition: interactive activities and technology-enhanced learning."
+    },
+    {
+      "id": "sains-s5",
+      "slug": "sains-standard-5",
+      "title": "BIJAK Sains — Standard 5",
+      "titleMs": "BIJAK Sains — Darjah 5",
+      "stream": "sains",
+      "level": "Standard 5",
+      "edition": "Discovery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "available",
+      "mascot": "atom",
+      "previewPages": 9,
+      "intro": "Science for Standard 5 in the Discovery Edition: scientific exploration and inquiry."
+    },
+    {
+      "id": "sains-s6",
+      "slug": "sains-standard-6",
+      "title": "BIJAK Sains — Standard 6",
+      "titleMs": "BIJAK Sains — Darjah 6",
+      "stream": "sains",
+      "level": "Standard 6",
+      "edition": "Exam Ready Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 8,
+      "finalMYR": 45.91,
+      "savingsMYR": 3.99,
+      "availability": "preorder",
+      "mascot": "atom",
+      "previewPages": 9,
+      "intro": "Science for Standard 6 in the Exam Ready Edition: revision and examination preparation."
+    },
+    {
+      "id": "math-f1",
+      "slug": "math-form-1",
+      "title": "BIJAK Math — Form 1",
+      "titleMs": "BIJAK Math — Tingkatan 1",
+      "stream": "math",
+      "level": "Form 1",
+      "edition": "Back to School Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Mathematics for Form 1 in the Back to School Edition: progressive learning and academic preparation."
+    },
+    {
+      "id": "math-f2",
+      "slug": "math-form-2",
+      "title": "BIJAK Math — Form 2",
+      "titleMs": "BIJAK Math — Tingkatan 2",
+      "stream": "math",
+      "level": "Form 2",
+      "edition": "Digital Interactive Edition",
+      "formats": [
+        "digital",
+        "interactive"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Mathematics for Form 2 in the Digital Interactive Edition: interactive activities and technology-enhanced learning."
+    },
+    {
+      "id": "math-f3",
+      "slug": "math-form-3",
+      "title": "BIJAK Math — Form 3",
+      "titleMs": "BIJAK Math — Tingkatan 3",
+      "stream": "math",
+      "level": "Form 3",
+      "edition": "Mastery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 5,
+      "finalMYR": 47.41,
+      "savingsMYR": 2.49,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Mathematics for Form 3 in the Mastery Edition: structured conceptual practice and skill development."
+    },
+    {
+      "id": "math-f4",
+      "slug": "math-form-4",
+      "title": "BIJAK Math — Form 4",
+      "titleMs": "BIJAK Math — Tingkatan 4",
+      "stream": "math",
+      "level": "Form 4",
+      "edition": "Genius Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 15,
+      "finalMYR": 42.42,
+      "savingsMYR": 7.48,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Mathematics for Form 4 in the Genius Edition: advanced reasoning and enrichment challenges."
+    },
+    {
+      "id": "math-f5",
+      "slug": "math-form-5",
+      "title": "BIJAK Math — Form 5",
+      "titleMs": "BIJAK Math — Tingkatan 5",
+      "stream": "math",
+      "level": "Form 5",
+      "edition": "Exam Ready Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "preorder",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Mathematics for Form 5 in the Exam Ready Edition: revision and examination preparation."
+    },
+    {
+      "id": "sains-f1",
+      "slug": "sains-form-1",
+      "title": "BIJAK Sains — Form 1",
+      "titleMs": "BIJAK Sains — Tingkatan 1",
+      "stream": "sains",
+      "level": "Form 1",
+      "edition": "Discovery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 10,
+      "finalMYR": 44.91,
+      "savingsMYR": 4.99,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Science for Form 1 in the Discovery Edition: scientific exploration and inquiry."
+    },
+    {
+      "id": "sains-f2",
+      "slug": "sains-form-2",
+      "title": "BIJAK Sains — Form 2",
+      "titleMs": "BIJAK Sains — Tingkatan 2",
+      "stream": "sains",
+      "level": "Form 2",
+      "edition": "Digital Interactive Edition",
+      "formats": [
+        "digital",
+        "interactive"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 12,
+      "finalMYR": 43.91,
+      "savingsMYR": 5.99,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Science for Form 2 in the Digital Interactive Edition: interactive activities and technology-enhanced learning."
+    },
+    {
+      "id": "sains-f3",
+      "slug": "sains-form-3",
+      "title": "BIJAK Sains — Form 3",
+      "titleMs": "BIJAK Sains — Tingkatan 3",
+      "stream": "sains",
+      "level": "Form 3",
+      "edition": "Discovery Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 5,
+      "finalMYR": 47.41,
+      "savingsMYR": 2.49,
+      "availability": "available",
+      "mascot": "aiko",
+      "previewPages": 9,
+      "intro": "Science for Form 3 in the Discovery Edition: scientific exploration and inquiry."
+    },
+    {
+      "id": "sains-f4",
+      "slug": "sains-form-4",
+      "title": "BIJAK Sains — Form 4",
+      "titleMs": "BIJAK Sains — Tingkatan 4",
+      "stream": "sains",
+      "level": "Form 4",
+      "edition": "Future Innovators Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 15,
+      "finalMYR": 42.42,
+      "savingsMYR": 7.48,
+      "availability": "available",
+      "mascot": "axel",
+      "previewPages": 9,
+      "intro": "Science for Form 4 in the Future Innovators Edition: science, engineering and innovation."
+    },
+    {
+      "id": "sains-f5",
+      "slug": "sains-form-5",
+      "title": "BIJAK Sains — Form 5",
+      "titleMs": "BIJAK Sains — Tingkatan 5",
+      "stream": "sains",
+      "level": "Form 5",
+      "edition": "Future Innovators Edition",
+      "formats": [
+        "printable"
+      ],
+      "originalMYR": 49.9,
+      "discountPct": 8,
+      "finalMYR": 45.91,
+      "savingsMYR": 3.99,
+      "availability": "preorder",
+      "mascot": "axel",
+      "previewPages": 9,
+      "intro": "Science for Form 5 in the Future Innovators Edition: science, engineering and innovation."
+    }
+  ],
+  "bundles": [
+    {
+      "id": "kindergarten-starter-pack",
+      "name": "BIJAK Kindergarten Starter Pack",
+      "discountPct": 18,
+      "books": [
+        "math-ages-4-5",
+        "math-ages-5-6",
+        "sains-ages-4-5",
+        "sains-ages-5-6"
+      ],
+      "originalMYR": 199.6,
+      "finalMYR": 163.67
+    },
+    {
+      "id": "math-primary-collection",
+      "name": "BIJAK Math Primary Collection",
+      "discountPct": 20,
+      "books": [
+        "math-standard-1",
+        "math-standard-2",
+        "math-standard-3",
+        "math-standard-4",
+        "math-standard-5",
+        "math-standard-6"
+      ],
+      "originalMYR": 299.4,
+      "finalMYR": 239.52
+    },
+    {
+      "id": "sains-discovery-collection",
+      "name": "BIJAK Sains Discovery Collection",
+      "discountPct": 18,
+      "books": [
+        "sains-ages-4-5",
+        "sains-standard-2",
+        "sains-standard-5",
+        "sains-form-1",
+        "sains-form-3"
+      ],
+      "originalMYR": 249.5,
+      "finalMYR": 204.59
+    },
+    {
+      "id": "standard-1-combo",
+      "name": "BIJAK Standard 1 Math & Science Combo",
+      "discountPct": 18,
+      "books": [
+        "math-standard-1",
+        "sains-standard-1"
+      ],
+      "originalMYR": 99.8,
+      "finalMYR": 81.84
+    },
+    {
+      "id": "back-to-school-mega-pack",
+      "name": "BIJAK Back to School Mega Pack",
+      "discountPct": 25,
+      "books": [
+        "math-ages-4-5",
+        "math-standard-1",
+        "math-standard-4",
+        "sains-standard-1",
+        "math-form-1"
+      ],
+      "originalMYR": 249.5,
+      "finalMYR": 187.13
+    },
+    {
+      "id": "secondary-stem-collection",
+      "name": "BIJAK Secondary STEM Collection",
+      "discountPct": 22,
+      "books": [
+        "math-form-1",
+        "math-form-2",
+        "math-form-3",
+        "math-form-4",
+        "math-form-5",
+        "sains-form-1",
+        "sains-form-2",
+        "sains-form-3",
+        "sains-form-4",
+        "sains-form-5"
+      ],
+      "originalMYR": 499,
+      "finalMYR": 389.22
+    }
+  ]
+}

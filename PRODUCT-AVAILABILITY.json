@@ -1,0 +1,239 @@
+{
+  "note": "Internal record. Storefront availability labels are presentation values only; none of these titles is confirmed as an approved, published, in-stock commercial product.",
+  "products": [
+    {
+      "slug": "math-ages-4-5",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-ages-5-6",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-ages-4-5",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-ages-5-6",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-1",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-2",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-3",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-4",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-5",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-standard-6",
+      "storefrontLabel": "preorder",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-standard-1",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-standard-2",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-standard-3",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-standard-4",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "pending external integration"
+    },
+    {
+      "slug": "sains-standard-5",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-standard-6",
+      "storefrontLabel": "preorder",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-form-1",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-form-2",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "pending external integration"
+    },
+    {
+      "slug": "math-form-3",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-form-4",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "math-form-5",
+      "storefrontLabel": "preorder",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-form-1",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-form-2",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "pending external integration"
+    },
+    {
+      "slug": "sains-form-3",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-form-4",
+      "storefrontLabel": "available",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    },
+    {
+      "slug": "sains-form-5",
+      "storefrontLabel": "preorder",
+      "publicationStatus": "unverified: requires founder confirmation against existing BIJAK publications",
+      "commercialPricingApproval": "pending commercial approval",
+      "pageCountAvailable": false,
+      "previewIsFullBook": false,
+      "digitalEntitlements": "n/a"
+    }
+  ]
+}
